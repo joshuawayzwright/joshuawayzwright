@@ -44,3 +44,12 @@ No software license is selected automatically. A public repository without an ex
 ## APK policy
 
 No placeholder APKs are generated. Android binaries may be published only after a genuine build, signing and verification workflow is implemented.
+
+## oss-progress.sh
+
+Read-only. Measures progress towards the Claude for Open Source Program criteria: merged PRs to repos you don't own, and outside contributors per public repo over the last 12 months. Needs `gh`, `jq` and bash 4 or later. See [OSS-ROADMAP.md](../OSS-ROADMAP.md).
+
+```bash
+scripts/oss-progress.sh                         # every public repo you own
+scripts/oss-progress.sh joshuawayzwright ai-download-center
+```

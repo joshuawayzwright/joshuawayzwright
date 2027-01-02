@@ -19,8 +19,6 @@ G'day, I'm **Joshua Wright** (Sudo). I build practical software for people who w
 
 Right now I'm:
 
-- 🛠️ **Running [The Solo Service Provider](https://thesoloserviceprovider.com.au/)**: an online shop of digital toolkits, calculators and services for Australian sole traders and small service businesses.
-- 🤖 **Building SOLO AI**: a practical AI assistant for small businesses, with a web app and a native Android app written in Kotlin and Jetpack Compose. Accounts, sources-backed answers and account deletion are built; the Google Play release is being prepared.
 - 🧠 **Building Jarvis**: my own AI engineering agent for the terminal. It searches code across GitHub, pulls repositories, makes changes, runs tests and opens draft pull requests, and you can talk to it by voice. It has [its own repository](https://github.com/joshuawayzwright/jarvis).
 - 🧰 **Publishing free tools for sole traders**: a [quote builder](https://joshuawayzwright.github.io/ai-quote-builder/), a [pricing planner](https://joshuawayzwright.github.io/ai-service-pricing/) and a [follow-up planner](https://joshuawayzwright.github.io/ai-follow-up-planner/).
 - 🗂️ **Maintaining [AI Download Centre](https://joshuawayzwright.github.io/ai-download-center/)**: a public directory of 980+ AI models, assistants and tools with links to official sources.
@@ -31,37 +29,9 @@ I build things end to end, test them properly, and say clearly what each product
 
 ## Follow along
 
-| Where | The Solo Service Provider | WrightWayz |
-|---|---|---|
-| **Website** | [thesoloserviceprovider.com.au](https://thesoloserviceprovider.com.au/) | [wrightwayz.com](https://www.wrightwayz.com/) |
-| **YouTube** | [@TheSoloServiceProvider](https://www.youtube.com/@TheSoloServiceProvider) | |
-| **X** | [@TheSoloService](https://x.com/TheSoloService) | |
-| **Instagram** | [@soloservicepro](https://www.instagram.com/soloservicepro/) | [@wrightwayzcharity](https://www.instagram.com/wrightwayzcharity/) |
-| **Threads** | [@soloservicepro](https://www.threads.com/@soloservicepro) | |
-| **Facebook** | [The Solo Service Provider](https://www.facebook.com/share/1ZSV63yiV3/) | [WrightWayz](https://www.facebook.com/people/Wrightwayz/61592187395142/) |
+**WrightWayz:** [Website](https://www.wrightwayz.com/) · [Instagram](https://www.instagram.com/wrightwayzcharity/) · [Facebook](https://www.facebook.com/people/Wrightwayz/61592187395142/)
 
 Personal: [LinkedIn](https://www.linkedin.com/in/joshuawright-solo) · [TikTok @joshwrightwayz](https://www.tiktok.com/@joshwrightwayz) · [GitHub](https://github.com/joshuawayzwright)
-
-## The Solo Service Provider
-
-<a href="https://thesoloserviceprovider.com.au/"><img src="assets/solo-banner.png" width="798" alt="SOLO Service Provider — Work smarter. Go further. Original gold and steel emblem with the hooded SOLO AI guardian." /></a>
-
-**WORK SMARTER. GO FURTHER.** Practical digital tools for Australian sole traders and small service businesses.
-
-- **[SOLO online shop](https://thesoloserviceprovider.com.au/shop/)**: 16 ready-to-use digital toolkits for quoting and invoicing, cashflow, bookings, customer support, operations and AI workflows, including four **Trade Editions** for cleaners, handymen, lawn and garden businesses and mobile dog groomers. One-off purchases with a 30-day money-back guarantee.
-- **[Free hourly rate calculator](https://thesoloserviceprovider.com.au/rate-calculator.html)**: works out what a sole trader needs to charge after super, business costs, time off and unbillable hours.
-- **[Revenue Rescue](https://thesoloserviceprovider.com.au/revenue-rescue.html)**: a service that helps local businesses turn more website visitors into paid jobs.
-- **SOLO AI**: in testing on web and Android; not yet on Google Play.
-
-**What I built behind it (private repository):**
-
-- A static site and shop on **Vercel**, with **Node.js serverless functions** for checkout, webhooks, downloads and the SOLO AI API.
-- **Stripe** checkout and webhooks, with idempotent event handling and refund processing.
-- **Supabase (PostgreSQL)** for orders, accounts and access grants, with row-level security and service-role-only access.
-- Secure, expiring download links, emailed access-link recovery and **Klaviyo** email automation.
-- The **SOLO AI Android app** in Kotlin and Jetpack Compose: streaming replies, answers with web sources, emailed-code sign-up and password reset, Keystore-encrypted sessions and in-app account deletion.
-- Privacy-aware analytics with **GA4**, **Google Ads** and **Meta Pixel** that respect Global Privacy Control and Do Not Track, behind a strict Content Security Policy.
-- **300+ automated tests** run on every deploy.
 
 ## Projects
 
@@ -93,6 +63,18 @@ A live public directory of AI models, assistants and tools: 112 hand-picked list
 A project planning and learning workspace with eight browser tools: Prompt Vault, Idea Canvas, Priority Coach, Study Cards, Content Planner, Research Tracker, GitHub Live Hub and Workflow Lab. It runs in the browser with local storage; there's no model inference or cloud sync.
 
 **[Open ProjectForge](https://joshuawayzwright.github.io/projectforge-ai/) · [Source](https://github.com/joshuawayzwright/projectforge-ai)**
+
+### Online shop and AI assistant (private repository, no longer trading)
+
+A digital-products shop and a small-business AI assistant I built end to end:
+
+- A static site and shop on **Vercel**, with **Node.js serverless functions** for checkout, webhooks, downloads and the assistant's API.
+- **Stripe** checkout and webhooks, with idempotent event handling and refund processing.
+- **Supabase (PostgreSQL)** for orders, accounts and access grants, with row-level security and service-role-only access.
+- Secure, expiring download links, emailed access-link recovery and **Klaviyo** email automation.
+- An **Android app** in Kotlin and Jetpack Compose: streaming replies, answers with web sources, emailed-code sign-up and password reset, Keystore-encrypted sessions and in-app account deletion.
+- Analytics that respect Global Privacy Control and Do Not Track, behind a strict Content Security Policy.
+- **300+ automated tests** run on every deploy.
 
 ### [WrightWayz website](https://www.wrightwayz.com/)
 
@@ -136,7 +118,7 @@ Commercial products and WrightWayz keep separate identities, governance, funds a
 **LinkedIn:** [linkedin.com/in/joshuawright-solo](https://www.linkedin.com/in/joshuawright-solo)<br />
 **Location:** Gold Coast, Queensland, Australia
 
-When you get in touch, please name **The Solo Service Provider**, **SOLO AI**, **Jarvis**, **AI Download Centre**, **ProjectForge** or **WrightWayz** so your message reaches the right project.
+When you get in touch, please name **Jarvis**, **AI Download Centre**, **ProjectForge** or **WrightWayz** so your message reaches the right project.
 
 ---
 
@@ -144,6 +126,6 @@ When you get in touch, please name **The Solo Service Provider**, **SOLO AI**, *
 
 **REAL TOOLS. REAL RESULTS.**
 
-Profile updated **19 November 2026** · [Profile audit and earlier status notes](PROFILE-AUDIT.md) · [Original artwork sources](assets/README.md)
+Profile updated **2 January 2027** · [Profile audit and earlier status notes](PROFILE-AUDIT.md) · [Original artwork sources](assets/README.md)
 
 </div>
